@@ -9,7 +9,7 @@
     "url": "https://github.com/Kimi-Nady11/McHub.git"
   },
   "private": true,
-  "version": "1.0.0",
+  "version": "0.1.0",
   "type": "module",
   "main": "electron/main.cjs",
   "scripts": {

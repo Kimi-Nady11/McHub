@@ -27,7 +27,7 @@ async function getPublicIp(timeoutMs = 3500) {
   try {
     const res = await fetch('https://api.ipify.org?format=json', {
       signal: controller.signal,
-      headers: { 'User-Agent': 'mc-hub/1.0.0 (desktop-control-panel)' },
+      headers: { 'User-Agent': 'McHub/0.1.0 (https://github.com/Kimi-Nady11/McHub)' },
     });
     if (!res.ok) return { ok: false, ip: null, error: `HTTP ${res.status}` };
     const data = await res.json();

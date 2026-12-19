@@ -6,7 +6,7 @@ const crypto = require('node:crypto');
 const { Readable } = require('node:stream');
 const { ensureDir, sanitizeFileName } = require('./atomicFs.cjs');
 
-const USER_AGENT = 'McHub/1.0.0 (https://github.com/Kimi-Nady11/McHub)';
+const USER_AGENT = 'McHub/0.1.0 (https://github.com/Kimi-Nady11/McHub)';
 
 const PLUGIN_SOFTWARES = new Set(['paper', 'purpur', 'spigot', 'bukkit']);
 const MOD_LOADERS = new Set(['fabric', 'forge', 'neoforge']);
