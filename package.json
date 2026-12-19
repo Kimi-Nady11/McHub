@@ -1,0 +1,90 @@
+{
+  "name": "mc-hub",
+  "productName": "Mc Hub",
+  "description": "Free, open-source high-density desktop Minecraft server management control panel",
+  "author": "Mc Hub Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kimi-Nady11/McHub.git"
+  },
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "dev:web": "vite --port 5173",
+    "test:bridge": "node scripts/test-bridge.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.app.json && tsc --noEmit -p tsconfig.node.json",
+    "check:electron": "node --check electron/main.cjs && node --check electron/preload.cjs",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "app:start": "electron .",
+    "app:dir": "npm run build && electron-builder --win dir",
+    "app:build": "tsc -b && vite build && electron-builder --win",
+    "app:build-installer": "tsc -b && vite build && electron-builder --win nsis portable"
+  },
+  "build": {
+    "appId": "com.mchub.app",
+    "productName": "Mc Hub",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "build/icon.png",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "Mc-Hub-Setup-${version}.exe"
+    },
+    "portable": {
+      "artifactName": "Mc-Hub-${version}-portable.exe"
+    },
+    "publish": null
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.0",
+    "postcss": "^8.5.1",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}
