@@ -4,7 +4,7 @@ A **100% free, open-source**, high-density dark-mode desktop Minecraft server co
 
 ## Download
 
-Grab the latest Windows installer (`Mc-Hub-Setup-0.1.0.exe`) or portable executable (`Mc-Hub-0.1.0-portable.exe`) from the [GitHub Releases](https://github.com/Kimi-Nady11/McHub/releases) page.
+Grab the latest Windows installer (`Mc-Hub-Setup-1.0.0.exe`) or portable executable (`Mc-Hub-1.0.0-portable.exe`) from the [GitHub Releases](https://github.com/Kimi-Nady11/McHub/releases) page.
 
 > **Install tip:** Keep the default installation directory (`%LocalAppData%\Programs\Mc Hub`) or select a separate folder. Do not install into a source code checkout folder.
 
