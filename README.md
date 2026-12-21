@@ -41,7 +41,7 @@ Grab the latest Windows installer (`Mc-Hub-Setup-1.0.0.exe`) or portable executa
 - **OS:** Windows 10 / 11 (64-bit) for the packaged `.exe` releases
 - **Java:** **Java 21+** recommended (required for Minecraft `1.20.5+`, `1.21+`, and `26.x`)
 - **Memory:** 4 GB+ RAM free (depends on your server's `-Xmx` allocation)
-- **Disk:** ~200 MB for the app plus space for server JARs, worlds, and backups
+- **Disk:** ~400 MB for the app plus space for server JARs, worlds, and backups
 
 ## Build From Source
 
